@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "silentclient",
+  "version": "${version}",
+  "name": "Silent Client",
+  "description": "All-in-one utility client: Chest Tracker, Dark GUI, Crafter Presets, Macros, Name Protect and more.",
+  "authors": [
+    "You"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.silentclient.SilentClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2 <26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "silentclient.mixins.json"
+  ]
+}
